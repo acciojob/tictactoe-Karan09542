@@ -1,7 +1,7 @@
 //your JS code here. If required.
 const form = document.querySelector("form");
-const player1= document.getElementById("player-1");
-const player2= document.getElementById("player-2");
+const player1= document.getElementById("player1");
+const player2= document.getElementById("player2");
 
 const board = document.getElementById("board")
 const boxes = [...document.querySelectorAll(".block")];
@@ -33,7 +33,7 @@ function showTurn(){
 }
 function showWinner() {
   const whoWon = isPlayerOne ? player1.value : player2.value;
-  messageBox.innerHTML = `${decorator(whoWon)}, Congratulations you won!`;
+  messageBox.innerHTML = `${decorator(whoWon)}, congratulations you won!`;
 
 }
 
