@@ -29,7 +29,7 @@ function decorator(str){
 }
 function showTurn(){
     const whosTurn = isPlayerOne ? player1.value : player2.value
-    messageBox.innerHTML = `${decorator(whosTurn)}, is you're up` 
+    messageBox.innerHTML = `${decorator(whosTurn)}, you're up` 
 }
 function showWinner() {
   const whoWon = isPlayerOne ? player1.value : player2.value;
