@@ -69,19 +69,15 @@ function checkWinner() {
         block1.classList.add("winner");
         block2.classList.add("winner");
         block3.classList.add("winner");
+		showWinner()
+	    boxes.forEach((ele)=> {
+	        ele.disabled = true;
+	        restart.hidden = false;
+	    })
         isGameOver=true;
 		return;
       }
     }
-  }
-  if(isGameOver){
-    showWinner()
-    boxes.forEach((ele)=> {
-        ele.disabled = true;
-        restart.hidden = false;
-    })
-  } else{
-	  showTurn()
   }
 }
 
