@@ -98,7 +98,7 @@ function handleUserClick(e) {
   const ele = e.target;
   if (ele.matches(".block")) {
     if (isPlayerOne) {
-      ele.innerHTML = "&cross;";
+      ele.innerHTML = "x";
       ele.disabled = true;
       isPlayerOne = !isPlayerOne;
       checkWinner();
