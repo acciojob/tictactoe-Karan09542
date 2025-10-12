@@ -14,9 +14,9 @@ function handleSubmit(e){
         alert("Please, provides your name")
         return;
     }else {
+		showTurn()
         board.style.display = "grid";
         form.hidden = true;
-        showTurn()
     }
 }
 form.addEventListener("submit", handleSubmit)
@@ -47,6 +47,7 @@ const winList = [
   [0, 4, 8],
   [2, 4, 6],
 ];
+
 function checkWinner() {
   if (!isGameOver) {
     for (let pattern of winList) {
@@ -68,11 +69,10 @@ function checkWinner() {
         block1.classList.add("winner");
         block2.classList.add("winner");
         block3.classList.add("winner");
-        showWinner();
         isGameOver=true;
+		return;
       }
     }
-    showTurn()
   }
   if(isGameOver){
     showWinner()
@@ -80,6 +80,8 @@ function checkWinner() {
         ele.disabled = true;
         restart.hidden = false;
     })
+  } else{
+	  showTurn()
   }
 }
 
@@ -111,3 +113,4 @@ function handleUserClick(e) {
   }
 }
 board.addEventListener("click", handleUserClick);
+
