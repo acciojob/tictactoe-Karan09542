@@ -1,1 +1,51 @@
 /*  your css code here. If applicable */
+
+:root {
+    --block-size: 108px;
+}
+.container {
+    text-align: center;
+}
+
+form div {
+    margin-bottom: 1rem;
+}
+
+#board {
+    margin-top: 1rem;
+    display: none;
+    grid-template-columns: repeat(3, var(--block-size));
+    justify-content: center;
+
+}
+#board .block {
+    width: var(--block-size);
+    height: var(--block-size);
+    aspect-ratio: 1/1;
+    color: black;
+    background-color: #ffc0cb;
+    border: 1px solid black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: calc(var(--block-size) - 40px);
+    cursor: pointer;
+}
+#board .block:disabled {
+    background-color: #800080;
+}
+#board .winner{
+    border: 9px solid orange;
+}
+
+button {
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    
+}
+
+#restart {
+    margin-top: 1rem;
+    cursor: pointer;
+}
