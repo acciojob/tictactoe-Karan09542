@@ -25,7 +25,7 @@ let isPlayerOne = true;
 let isGameOver = false;
 
 function decorator(str){
-    return str.slice(0,1).toUpperCase() + str.slice(1)
+    return str
 }
 function showTurn(){
     const whosTurn = isPlayerOne ? player1.value : player2.value
@@ -33,7 +33,7 @@ function showTurn(){
 }
 function showWinner() {
   const whoWon = isPlayerOne ? player1.value : player2.value;
-  messageBox.innerHTML = `${decorator(whoWon)}, congratulations you won!`;
+  messageBox.innerHTML = `${decorator(whoWon)} congratulations you won!`;
 
 }
 
