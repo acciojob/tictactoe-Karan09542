@@ -79,6 +79,7 @@ function checkWinner() {
       }
     }
   }
+  showTurn()
 }
 
 restart.addEventListener("click", ()=> {
